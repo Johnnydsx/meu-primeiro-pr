@@ -2,6 +2,11 @@
 
 Projeto de exemplo para aprender o fluxo de Pull Request com GitHub CLI.
 
+## Requisitos
+
+- Git instalado
+- Conta no GitHub
+
 ## Como contribuir
 
 1. Fork este repositório
